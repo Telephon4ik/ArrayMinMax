@@ -1,0 +1,10 @@
+C:\Users\Admin\source\repos\ArrayMinMax\ArrayMinMax\bin\Debug\ArrayMinMax.exe.config
+C:\Users\Admin\source\repos\ArrayMinMax\ArrayMinMax\bin\Debug\ArrayMinMax.exe
+C:\Users\Admin\source\repos\ArrayMinMax\ArrayMinMax\bin\Debug\ArrayMinMax.pdb
+C:\Users\Admin\source\repos\ArrayMinMax\ArrayMinMax\obj\Debug\ArrayMinMax.csprojAssemblyReference.cache
+C:\Users\Admin\source\repos\ArrayMinMax\ArrayMinMax\obj\Debug\ArrayMinMax.Properties.Resources.resources
+C:\Users\Admin\source\repos\ArrayMinMax\ArrayMinMax\obj\Debug\ArrayMinMax.csproj.GenerateResource.cache
+C:\Users\Admin\source\repos\ArrayMinMax\ArrayMinMax\obj\Debug\ArrayMinMax.csproj.CoreCompileInputs.cache
+C:\Users\Admin\source\repos\ArrayMinMax\ArrayMinMax\obj\Debug\ArrayMinMax.exe
+C:\Users\Admin\source\repos\ArrayMinMax\ArrayMinMax\obj\Debug\ArrayMinMax.pdb
+C:\Users\Admin\source\repos\ArrayMinMax\ArrayMinMax\obj\Debug\ArrayMinMax.Form1.resources
